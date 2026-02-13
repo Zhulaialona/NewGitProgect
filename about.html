@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Demo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            margin-bottom: 32px;
+            text-align: center;
+            font-size: 36px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: #020617;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 20px;
+            color: #38bdf8;
+        }
+
+        .card p {
+            margin: 0;
+            line-height: 1.5;
+            color: #cbd5f5;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>HTML карточки</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h2>Минимум</h2>
+            <p>Один файл. Никаких зависимостей. Открывается в любом браузере.</p>
+        </div>
+        <div class="card">
+            <h2>Адаптивность</h2>
+            <p>Grid автоматически подстраивается под ширину экрана.</p>
+        </div>
+        <div class="card">
+            <h2>Анимация</h2>
+            <p>Небольшие hover-эффекты делают интерфейс живым.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Сделано просто, но аккуратно ✨
+    </div>
+</div>
+
+</body>
+</html>
